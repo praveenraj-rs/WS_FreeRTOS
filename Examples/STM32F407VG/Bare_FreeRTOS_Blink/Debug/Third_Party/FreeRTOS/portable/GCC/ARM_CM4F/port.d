@@ -1,0 +1,20 @@
+Third_Party/FreeRTOS/portable/GCC/ARM_CM4F/port.o: \
+ ../Third_Party/FreeRTOS/portable/GCC/ARM_CM4F/port.c \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/FreeRTOS.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/FreeRTOSConfig.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/projdefs.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/portable.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/deprecated_definitions.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/mpu_wrappers.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/task.h \
+ /home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/list.h
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/FreeRTOS.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/FreeRTOSConfig.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/projdefs.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/portable.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/deprecated_definitions.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/mpu_wrappers.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/task.h:
+/home/praveenrajrs/Desktop/WS_FreeRTOS/Examples/STM32F407VG/Third_Party/FreeRTOS/include/list.h:
